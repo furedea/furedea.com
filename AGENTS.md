@@ -19,4 +19,4 @@ This repository contains the Astro source for `furedea.com`.
 
 Use Test-Spec Driven Development. Add or change an executable specification before the implementation, then run `pnpm check` and `pnpm check:e2e`. Record broad architectural rationale in an ADR instead of duplicating behavior in prose.
 
-Keep public documentation, code comments, and commit messages in English. Use Conventional Commits.
+Keep public documentation and code comments in English. Write branch commit messages in English with Conventional Commits; a squash merge takes the Japanese pull request body as its commit body by design.
