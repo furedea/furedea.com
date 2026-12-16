@@ -1,10 +1,8 @@
----
-status: superseded
-date: 2026-08-10
-superseded-by: [ADR-0008]
----
-
 # ADR-0007: Generate article social covers
+
+- Status: Superseded
+- Date: 2026-08-10
+- Superseded by: [ADR-0008](0008_generate_only_article_social_previews.md)
 
 In the context of presenting repository-authored articles consistently on the website and in
 social previews, facing the maintenance cost and visual drift of manually authored cover images,

@@ -1,10 +1,8 @@
----
-status: accepted
-date: 2026-11-04
-supersedes: [ADR-0002]
----
-
 # ADR-0016: Serve from a static-assets Worker
+
+- Status: Accepted
+- Date: 2026-11-04
+- Supersedes: [ADR-0002](0002_deploy_with_cloudflare_pages.md)
 
 In the context of hosting `furedea.com` next to `furedea.com/effort-or-luck/`, which is already a
 Worker of static assets, facing a Pages project whose settings live only in the dashboard and a
