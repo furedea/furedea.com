@@ -9,6 +9,15 @@ interface Work {
 
 export const works: Work[] = [
   {
+    title: { ja: "agent-platform", en: "agent-platform" },
+    description: {
+      ja: "コーディングエージェントを動かす基盤．トークンをエージェントから隔離する型付き GitHub Gateway から構築している．",
+      en: "Infrastructure for running coding agents, starting with a typed GitHub Gateway that keeps tokens away from them.",
+    },
+    url: "https://github.com/furedea/agent-platform",
+    tags: ["Rust", "CLI"],
+  },
+  {
     title: { ja: "agent-harness", en: "agent-harness" },
     description: {
       ja: "Claude Code や Codex の hooks，skills，権限ルールを1つの Nix 設定で管理するエージェントハーネス．",
@@ -25,15 +34,6 @@ export const works: Work[] = [
     },
     url: "https://github.com/furedea/agent-config",
     tags: ["Python", "Claude Code", "Codex"],
-  },
-  {
-    title: { ja: "agent-platform", en: "agent-platform" },
-    description: {
-      ja: "コーディングエージェントを動かす基盤．トークンをエージェントから隔離する型付き GitHub Gateway から構築している．",
-      en: "Infrastructure for running coding agents, starting with a typed GitHub Gateway that keeps tokens away from them.",
-    },
-    url: "https://github.com/furedea/agent-platform",
-    tags: ["Rust", "CLI"],
   },
   {
     title: { ja: "dotfiles", en: "dotfiles" },
