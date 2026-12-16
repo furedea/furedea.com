@@ -1,10 +1,8 @@
----
-status: superseded
-date: 2026-08-06
-superseded-by: [ADR-0014]
----
-
 # ADR-0006: Publish articles from CI
+
+- Status: Superseded
+- Date: 2026-08-06
+- Superseded by: [ADR-0014](0014_complete_esa_discovery_before_publishing.md)
 
 In the context of publishing repository-authored articles to esa after merging into `main`,
 facing the need for unattended, repeatable updates without committing remote post identifiers

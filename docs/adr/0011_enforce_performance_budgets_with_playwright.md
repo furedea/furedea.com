@@ -1,10 +1,8 @@
----
-status: superseded
-date: 2026-08-14
-superseded-by: [ADR-0012]
----
-
 # ADR-0011: Enforce performance budgets with Playwright
+
+- Status: Superseded
+- Date: 2026-08-14
+- Superseded by: [ADR-0012](0012_stabilize_performance_measurements.md)
 
 In the context of guarding the static Astro site's performance as published pages increase,
 facing the need for repeatable pre-deployment measurements without adding a dependency affected

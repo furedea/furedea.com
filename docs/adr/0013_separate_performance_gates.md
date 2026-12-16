@@ -1,10 +1,8 @@
----
-status: accepted
-date: 2026-08-15
-supersedes: [ADR-0012]
----
-
 # ADR-0013: Separate performance gates
+
+- Status: Accepted
+- Date: 2026-08-15
+- Supersedes: [ADR-0012](0012_stabilize_performance_measurements.md)
 
 In the context of protecting site performance without delaying every merge, facing deterministic
 resource limits and variable rendering timings combined in one long required check, we decided to

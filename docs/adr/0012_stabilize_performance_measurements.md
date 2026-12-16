@@ -1,11 +1,9 @@
----
-status: superseded
-date: 2026-08-15
-supersedes: [ADR-0011]
-superseded-by: [ADR-0013]
----
-
 # ADR-0012: Stabilize performance measurements
+
+- Status: Superseded
+- Date: 2026-08-15
+- Supersedes: [ADR-0011](0011_enforce_performance_budgets_with_playwright.md)
+- Superseded by: [ADR-0013](0013_separate_performance_gates.md)
 
 In the context of enforcing browser performance budgets on variable GitHub-hosted runners,
 facing a paint-time outlier consistent with runtime network variability while resource and

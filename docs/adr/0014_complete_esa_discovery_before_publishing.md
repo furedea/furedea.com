@@ -1,10 +1,8 @@
----
-status: accepted
-date: 2026-09-08
-supersedes: [ADR-0006]
----
-
 # ADR-0014: Complete esa discovery before publishing
+
+- Status: Accepted
+- Date: 2026-09-08
+- Supersedes: [ADR-0006](0006_publish_articles_from_ci.md)
 
 In the context of repeatable esa publishing, retaining the CI publishing and credential
 model from [ADR-0006](0006_publish_articles_from_ci.md), facing canonical-URL search results
