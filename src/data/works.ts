@@ -9,6 +9,15 @@ interface Work {
 
 export const works: Work[] = [
   {
+    title: { ja: "agent-platform", en: "agent-platform" },
+    description: {
+      ja: "コーディングエージェントを動かす基盤．トークンをエージェントから隔離する型付き GitHub Gateway から構築している．",
+      en: "Infrastructure for running coding agents, starting with a typed GitHub Gateway that keeps tokens away from them.",
+    },
+    url: "https://github.com/furedea/agent-platform",
+    tags: ["Rust", "CLI"],
+  },
+  {
     title: { ja: "agent-harness", en: "agent-harness" },
     description: {
       ja: "Claude Code や Codex の hooks，skills，権限ルールを1つの Nix 設定で管理するエージェントハーネス．",
@@ -34,15 +43,6 @@ export const works: Work[] = [
     },
     url: "https://github.com/furedea/dotfiles",
     tags: ["Nix", "nix-darwin", "Home Manager"],
-  },
-  {
-    title: { ja: "努力か，運か", en: "Effort or Luck" },
-    description: {
-      ja: "同じ選択，違う運．100人のあなたが就活の1年を生きるブラウザゲーム．",
-      en: "Same choice, different luck: 100 versions of you live one job-hunting year. A browser game.",
-    },
-    url: "https://furedea.com/effort-or-luck/",
-    tags: ["TypeScript", "React", "Astro"],
   },
   {
     title: { ja: "rater", en: "rater" },
