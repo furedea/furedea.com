@@ -16,6 +16,7 @@
     "lint:fix": "oxlint src scripts tests astro.config.ts playwright.config.ts playwright_asset_budget.config.ts playwright_performance.config.ts vitest.config.ts --fix",
     "typecheck": "astro check",
     "test": "vitest run",
+    "test:pure": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "test:asset-budget": "playwright test --config=playwright_asset_budget.config.ts",

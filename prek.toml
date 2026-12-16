@@ -9,6 +9,8 @@ hooks = [
   { id = "format", name = "format", entry = "pnpm run format:check", language = "system", files = "\\.(ts|tsx|js|jsx)$", pass_filenames = false, stages = ["pre-commit"] },
   { id = "lint", name = "lint", entry = "pnpm run lint", language = "system", files = "\\.(ts|tsx|js|jsx)$", pass_filenames = false, stages = ["pre-commit"] },
   { id = "typecheck", name = "typecheck", entry = "pnpm run typecheck", language = "system", files = "\\.(ts|tsx|js|jsx)$", pass_filenames = false, stages = ["pre-commit"] },
+  # Only the pure tests run here; Playwright E2E runs separately.
+  { id = "test-pure", name = "test-pure", entry = "pnpm run test:pure", language = "system", pass_filenames = false, always_run = true, stages = ["pre-commit"] },
   { id = "ls-lint", name = "ls-lint", entry = "ls_lint", language = "system", pass_filenames = false, always_run = true, stages = ["pre-commit"] },
   { id = "commitlint", name = "commitlint", entry = "commitlint --edit", language = "system", stages = ["commit-msg"] },
 ]
