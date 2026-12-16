@@ -12,8 +12,8 @@
     "article:export:esa": "node scripts/export_esa.ts",
     "format": "oxfmt 'src/**/*.ts' 'scripts/**/*.ts' 'tests/**/*.ts' '*.ts' --no-error-on-unmatched-pattern",
     "format:check": "oxfmt --check 'src/**/*.ts' 'scripts/**/*.ts' 'tests/**/*.ts' '*.ts' --no-error-on-unmatched-pattern",
-    "lint": "oxlint src scripts tests astro.config.ts playwright.config.ts playwright_asset_budget.config.ts playwright_performance.config.ts vitest.config.ts --deny-warnings",
-    "lint:fix": "oxlint src scripts tests astro.config.ts playwright.config.ts playwright_asset_budget.config.ts playwright_performance.config.ts vitest.config.ts --fix",
+    "lint": "oxlint --type-aware src scripts tests astro.config.ts playwright.config.ts playwright_asset_budget.config.ts playwright_performance.config.ts vitest.config.ts --deny-warnings",
+    "lint:fix": "oxlint --type-aware src scripts tests astro.config.ts playwright.config.ts playwright_asset_budget.config.ts playwright_performance.config.ts vitest.config.ts --fix",
     "typecheck": "astro check",
     "test": "vitest run",
     "test:pure": "vitest run",
@@ -49,6 +49,7 @@
     "knip": "6.4.1",
     "oxfmt": "0.44.0",
     "oxlint": "1.59.0",
+    "oxlint-tsgolint": "0.25.0",
     "vitest": "4.1.12",
     "wrangler": "4.154.0"
   },

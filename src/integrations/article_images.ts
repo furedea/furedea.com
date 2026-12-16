@@ -1,4 +1,5 @@
 import { cp, readFile } from "node:fs/promises";
+import type { ServerResponse } from "node:http";
 import { extname, isAbsolute, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -18,7 +19,7 @@ export default function articleImages(): AstroIntegration {
     name: "article-images",
     hooks: {
       "astro:server:setup": ({ server }) => {
-        server.middlewares.use("/images", async (request, response, next) => {
+        server.middlewares.use("/images", (request, response, next) => {
           const requestPath = decodeURIComponent(
             new URL(request.url ?? "/", "http://local").pathname,
           );
@@ -28,16 +29,7 @@ export default function articleImages(): AstroIntegration {
             return;
           }
 
-          try {
-            response.setHeader("Content-Type", CONTENT_TYPES[extname(imagePath)] ?? "");
-            response.end(await readFile(imagePath));
-          } catch (error) {
-            if (isMissingFile(error)) {
-              next();
-              return;
-            }
-            next(error);
-          }
+          void sendArticleImage(imagePath, response, next);
         });
       },
       "astro:build:done": async ({ dir }) => {
@@ -59,6 +51,23 @@ export function resolveArticleImagePath(
     return undefined;
   }
   return CONTENT_TYPES[extname(imagePath)] === undefined ? undefined : imagePath;
+}
+
+async function sendArticleImage(
+  imagePath: string,
+  response: ServerResponse,
+  next: (error?: unknown) => void,
+): Promise<void> {
+  try {
+    response.setHeader("Content-Type", CONTENT_TYPES[extname(imagePath)] ?? "");
+    response.end(await readFile(imagePath));
+  } catch (error) {
+    if (isMissingFile(error)) {
+      next();
+      return;
+    }
+    next(error);
+  }
 }
 
 function isMissingFile(error: unknown): boolean {
