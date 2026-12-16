@@ -20,8 +20,8 @@ export const works: Work[] = [
   {
     title: { ja: "agent-harness", en: "agent-harness" },
     description: {
-      ja: "Claude Code や Codex の hooks，skills，権限ルールを1つの Nix 設定で管理するエージェントハーネス．",
-      en: "One Nix configuration for the hooks, skills, and permission rules of Claude Code, Codex, and other coding agents.",
+      ja: "コーディングエージェントの hooks，skills，権限ルールを 1 つの Nix 設定で管理するエージェントハーネス．",
+      en: "One Nix configuration for the hooks, skills, and permission rules of coding agents.",
     },
     url: "https://github.com/furedea/agent-harness",
     tags: ["Rust", "Nix", "CLI"],
