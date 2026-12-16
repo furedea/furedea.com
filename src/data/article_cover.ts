@@ -66,6 +66,6 @@ export function createArticleCover(slug: string, article: ArticleCoverMetadata):
 }
 
 function getArticleCoverTheme(slug: string): ArticleCoverTheme {
-  const index = [...slug].reduce((sum, character) => sum + character.codePointAt(0)!, 0);
+  const index = Array.from(slug).reduce((sum, character) => sum + character.codePointAt(0)!, 0);
   return COVER_THEMES[index % COVER_THEMES.length]!;
 }

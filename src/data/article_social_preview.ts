@@ -95,7 +95,7 @@ function limitLines(lines: string[]): string[] {
 }
 
 function truncate(value: string): string {
-  const characters = [...value];
+  const characters = Array.from(value);
   while (visualWidth(`${characters.join("")}…`) > TITLE_LINE_WIDTH) {
     characters.pop();
   }
@@ -103,7 +103,7 @@ function truncate(value: string): string {
 }
 
 function visualWidth(value: string): number {
-  return [...value].reduce((width, character) => {
+  return Array.from(value).reduce((width, character) => {
     if (/\s/u.test(character)) {
       return width + 0.3;
     }
