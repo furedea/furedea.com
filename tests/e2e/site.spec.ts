@@ -122,8 +122,8 @@ test("lists personal and team works in the agreed order", async ({ page }) => {
   await expect(page.locator(".work-card h3")).toHaveText([
     "agent-harness",
     "agent-config",
+    "agent-platform",
     "dotfiles",
-    "Effort or Luck",
     "rater",
     "LLM-chatbot",
   ]);
